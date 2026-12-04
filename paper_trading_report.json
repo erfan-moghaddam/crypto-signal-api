@@ -1,6 +1,6 @@
 {
   "engine": "Crypto Signal Agent V4 Paper Trader",
-  "generated_at_utc": "2026-12-03T04:53:11.170279+00:00",
+  "generated_at_utc": "2026-12-04T05:53:15.076241+00:00",
   "mode": "PAPER_TRADING",
   "live_execution_enabled": false,
   "paper_trading_enabled": true,
@@ -43,7 +43,7 @@
     "signals": {
       "BUY": 2,
       "WAIT": 79,
-      "AVOID": 6181
+      "AVOID": 6231
     },
     "skipped_entries": {
       "outside_entry_range": 0,
@@ -53,7 +53,7 @@
       "portfolio_limit": 0
     }
   },
-  "last_processed_close_time_utc": "2026-12-03T03:59:59.999000+00:00",
+  "last_processed_close_time_utc": "2026-12-04T04:59:59.999000+00:00",
   "files": {
     "state": "logs/paper_trading/positions.json",
     "trades": "logs/paper_trading/trades.jsonl",
