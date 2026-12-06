@@ -2,20 +2,20 @@
   "agent": "Crypto Signal Agent",
   "version": "4.0.0-github",
   "strategy": "Multi-Timeframe Trend Following + Donchian Breakout + ATR Risk Management",
-  "generated_at_utc": "2026-12-05T20:38:14.519997+00:00",
+  "generated_at_utc": "2026-12-06T02:24:04.630173+00:00",
   "execution_enabled": false,
   "market": {
     "regime": "BEARISH",
     "score": 0,
     "maximum_score": 25,
     "risk_multiplier": 0.0,
-    "date": "2026-12-04T00:00:00+00:00",
-    "close_date": "2026-12-04T23:59:59.999000+00:00",
-    "data_age_hours": 20.63,
-    "close": 45500.0,
-    "ema_50": 67476.79637712,
-    "ema_200": 73216.29545386,
-    "rsi": 12.56,
+    "date": "2026-12-05T00:00:00+00:00",
+    "close_date": "2026-12-05T23:59:59.999000+00:00",
+    "data_age_hours": 2.4,
+    "close": 43078.71,
+    "ema_50": 66520.00867606,
+    "ema_200": 72916.41898168,
+    "rsi": 11.35,
     "reasons": [
       "BTC daily price is below EMA200",
       "BTC daily EMA50 is below EMA200",
@@ -52,27 +52,27 @@
         "entry_quality": 3
       },
       "market_regime": "BEARISH",
-      "candle_date": "2026-12-05T19:00:00+00:00",
-      "candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-      "confirmation_candle_date": "2026-12-05T16:00:00+00:00",
-      "confirmation_candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-      "data_age_hours": 0.63,
-      "confirmation_data_age_hours": 0.63,
+      "candle_date": "2026-12-06T01:00:00+00:00",
+      "candle_close_date": "2026-12-06T01:59:59.999000+00:00",
+      "confirmation_candle_date": "2026-12-05T20:00:00+00:00",
+      "confirmation_candle_close_date": "2026-12-05T23:59:59.999000+00:00",
+      "data_age_hours": 0.4,
+      "confirmation_data_age_hours": 2.4,
       "is_stale": false,
-      "price": 43205.8,
+      "price": 43533.46,
       "breakout_votes": 0,
       "maximum_breakout_votes": 3,
       "donchian": {
         "20": {
-          "upper": 46147.92,
+          "upper": 45427.81,
           "breakout": false
         },
         "55": {
-          "upper": 55059.75,
+          "upper": 54574.01,
           "breakout": false
         },
         "100": {
-          "upper": 61171.42,
+          "upper": 60751.05,
           "breakout": false
         }
       },
@@ -97,17 +97,17 @@
           "adx_confirmed": true,
           "directional_bullish": false
         },
-        "price": 43205.8,
-        "ema_20": 49740.78237259,
-        "ema_50": 54583.28824153,
-        "ema_200": 63700.54519997,
-        "macd_hist": -832.99387624,
-        "adx": 54.25,
-        "plus_di": 6.85,
-        "minus_di": 38.76,
-        "candle_date": "2026-12-05T16:00:00+00:00",
-        "candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-        "data_age_hours": 0.63,
+        "price": 43078.71,
+        "ema_20": 49106.29928948,
+        "ema_50": 54132.12831049,
+        "ema_200": 63495.35280992,
+        "macd_hist": -676.75459058,
+        "adx": 55.38,
+        "plus_di": 6.54,
+        "minus_di": 37.04,
+        "candle_date": "2026-12-05T20:00:00+00:00",
+        "candle_close_date": "2026-12-05T23:59:59.999000+00:00",
+        "data_age_hours": 2.4,
         "reasons": [
           "close_above_ema200=failed",
           "ema20_above_ema50=failed",
@@ -118,18 +118,18 @@
         ]
       },
       "indicators": {
-        "ema_20": 44364.08651791,
-        "ema_50": 47612.30097803,
-        "ema_200": 54765.20917093,
-        "rsi": 39.59,
-        "adx": 48.67,
-        "plus_di": 15.26,
-        "minus_di": 27.69,
-        "atr": 1498.03445435,
-        "atr_percent": 3.47,
-        "atr_extension": -0.77,
-        "macd_hist": 291.19410384,
-        "volume_ratio": 0.36
+        "ema_20": 43864.58207461,
+        "ema_50": 46682.64851256,
+        "ema_200": 54094.92727,
+        "rsi": 43.7,
+        "adx": 40.16,
+        "plus_di": 16.86,
+        "minus_di": 24.78,
+        "atr": 1221.00153728,
+        "atr_percent": 2.8,
+        "atr_extension": -0.27,
+        "macd_hist": 292.25843023,
+        "volume_ratio": 0.29
       },
       "reasons": [
         "4h close_above_ema200 failed",
@@ -163,19 +163,19 @@
         "entry_quality": 3
       },
       "market_regime": "BEARISH",
-      "candle_date": "2026-12-05T19:00:00+00:00",
-      "candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-      "confirmation_candle_date": "2026-12-05T16:00:00+00:00",
-      "confirmation_candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-      "data_age_hours": 0.63,
-      "confirmation_data_age_hours": 0.63,
+      "candle_date": "2026-12-06T01:00:00+00:00",
+      "candle_close_date": "2026-12-06T01:59:59.999000+00:00",
+      "confirmation_candle_date": "2026-12-05T20:00:00+00:00",
+      "confirmation_candle_close_date": "2026-12-05T23:59:59.999000+00:00",
+      "data_age_hours": 0.4,
+      "confirmation_data_age_hours": 2.4,
       "is_stale": false,
-      "price": 1312.84,
+      "price": 1352.85,
       "breakout_votes": 0,
       "maximum_breakout_votes": 3,
       "donchian": {
         "20": {
-          "upper": 1435.0,
+          "upper": 1424.1,
           "breakout": false
         },
         "55": {
@@ -183,7 +183,7 @@
           "breakout": false
         },
         "100": {
-          "upper": 1709.07,
+          "upper": 1698.48,
           "breakout": false
         }
       },
@@ -208,17 +208,17 @@
           "adx_confirmed": true,
           "directional_bullish": false
         },
-        "price": 1312.84,
-        "ema_20": 1494.37049311,
-        "ema_50": 1584.83190504,
-        "ema_200": 1829.25897386,
-        "macd_hist": -26.58207946,
-        "adx": 39.89,
-        "plus_di": 6.08,
-        "minus_di": 41.33,
-        "candle_date": "2026-12-05T16:00:00+00:00",
-        "candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-        "data_age_hours": 0.63,
+        "price": 1329.78,
+        "ema_20": 1478.69520805,
+        "ema_50": 1574.82986955,
+        "ema_200": 1824.28903382,
+        "macd_hist": -23.34997907,
+        "adx": 42.35,
+        "plus_di": 5.83,
+        "minus_di": 39.61,
+        "candle_date": "2026-12-05T20:00:00+00:00",
+        "candle_close_date": "2026-12-05T23:59:59.999000+00:00",
+        "data_age_hours": 2.4,
         "reasons": [
           "close_above_ema200=failed",
           "ema20_above_ema50=failed",
@@ -229,18 +229,18 @@
         ]
       },
       "indicators": {
-        "ema_20": 1369.18572433,
-        "ema_50": 1451.97785965,
-        "ema_200": 1588.35591596,
-        "rsi": 35.96,
-        "adx": 45.14,
-        "plus_di": 16.15,
-        "minus_di": 29.53,
-        "atr": 46.07347439,
-        "atr_percent": 3.51,
-        "atr_extension": -1.22,
-        "macd_hist": 2.40174072,
-        "volume_ratio": 0.52
+        "ema_20": 1353.37508638,
+        "ema_50": 1426.66210872,
+        "ema_200": 1573.48197206,
+        "rsi": 46.17,
+        "adx": 34.74,
+        "plus_di": 21.14,
+        "minus_di": 23.95,
+        "atr": 37.58269178,
+        "atr_percent": 2.78,
+        "atr_extension": -0.01,
+        "macd_hist": 9.37029272,
+        "volume_ratio": 0.28
       },
       "reasons": [
         "4h close_above_ema200 failed",
@@ -265,46 +265,46 @@
       "confirmation_timeframe": "4h",
       "signal": "AVOID",
       "signal_strength": "NONE",
-      "score": 14,
+      "score": 34,
       "score_breakdown": {
         "market_regime": 0,
         "trend": 5,
-        "momentum": 6,
+        "momentum": 20,
         "volume": 0,
-        "entry_quality": 3
+        "entry_quality": 9
       },
       "market_regime": "BEARISH",
-      "candle_date": "2026-12-05T19:00:00+00:00",
-      "candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-      "confirmation_candle_date": "2026-12-05T16:00:00+00:00",
-      "confirmation_candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-      "data_age_hours": 0.63,
-      "confirmation_data_age_hours": 0.63,
+      "candle_date": "2026-12-06T01:00:00+00:00",
+      "candle_close_date": "2026-12-06T01:59:59.999000+00:00",
+      "confirmation_candle_date": "2026-12-05T20:00:00+00:00",
+      "confirmation_candle_close_date": "2026-12-05T23:59:59.999000+00:00",
+      "data_age_hours": 0.4,
+      "confirmation_data_age_hours": 2.4,
       "is_stale": false,
-      "price": 56.23,
-      "breakout_votes": 0,
+      "price": 58.9,
+      "breakout_votes": 1,
       "maximum_breakout_votes": 3,
       "donchian": {
         "20": {
-          "upper": 58.28,
-          "breakout": false
+          "upper": 58.14,
+          "breakout": true
         },
         "55": {
           "upper": 70.9,
           "breakout": false
         },
         "100": {
-          "upper": 73.99,
+          "upper": 73.75,
           "breakout": false
         }
       },
       "entry_filters": {
-        "close_above_ema20": false,
+        "close_above_ema20": true,
         "volume_confirmed": false,
-        "rsi_in_entry_range": false,
+        "rsi_in_entry_range": true,
         "macd_positive": true,
         "atr_in_range": true,
-        "not_overextended": false
+        "not_overextended": true
       },
       "confirmation": {
         "timeframe": "4h",
@@ -319,17 +319,17 @@
           "adx_confirmed": true,
           "directional_bullish": false
         },
-        "price": 56.23,
-        "ema_20": 62.84501139,
-        "ema_50": 67.10624054,
-        "ema_200": 76.74658728,
-        "macd_hist": -1.07543525,
-        "adx": 46.99,
-        "plus_di": 6.85,
-        "minus_di": 41.14,
-        "candle_date": "2026-12-05T16:00:00+00:00",
-        "candle_close_date": "2026-12-05T19:59:59.999000+00:00",
-        "data_age_hours": 0.63,
+        "price": 56.63,
+        "ema_20": 62.25310555,
+        "ema_50": 66.69540758,
+        "ema_200": 76.54642224,
+        "macd_hist": -0.84578058,
+        "adx": 48.6,
+        "plus_di": 7.07,
+        "minus_di": 39.36,
+        "candle_date": "2026-12-05T20:00:00+00:00",
+        "candle_close_date": "2026-12-05T23:59:59.999000+00:00",
+        "data_age_hours": 2.4,
         "reasons": [
           "close_above_ema200=failed",
           "ema20_above_ema50=failed",
@@ -340,18 +340,18 @@
         ]
       },
       "indicators": {
-        "ema_20": 57.06303026,
-        "ema_50": 60.68616518,
-        "ema_200": 67.27196888,
-        "rsi": 41.76,
-        "adx": 53.8,
-        "plus_di": 13.12,
-        "minus_di": 30.35,
-        "atr": 1.78329306,
-        "atr_percent": 3.17,
-        "atr_extension": -0.47,
-        "macd_hist": 0.39668299,
-        "volume_ratio": 0.46
+        "ema_20": 57.14923607,
+        "ema_50": 59.93949973,
+        "ema_200": 66.68281933,
+        "rsi": 55.61,
+        "adx": 42.58,
+        "plus_di": 22.93,
+        "minus_di": 24.54,
+        "atr": 1.55517316,
+        "atr_percent": 2.64,
+        "atr_extension": 1.13,
+        "macd_hist": 0.5972428,
+        "volume_ratio": 0.71
       },
       "reasons": [
         "4h close_above_ema200 failed",
@@ -360,13 +360,13 @@
         "4h macd_positive failed",
         "4h adx_confirmed passed",
         "4h directional_bullish failed",
-        "1h RSI is outside the preferred entry range",
+        "1h RSI is in the preferred entry range",
         "1h MACD momentum is positive",
-        "1h price is below EMA20",
+        "1h price is above EMA20",
         "1h volume confirmation is insufficient",
-        "Donchian breakout votes: 0/3",
+        "Donchian breakout votes: 1/3",
         "1h volatility is inside the preferred range",
-        "1h price is overextended from EMA20"
+        "1h price is not overextended from EMA20"
       ],
       "trade_levels": null
     }
